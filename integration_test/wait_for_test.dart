@@ -10,7 +10,6 @@ void main() {
       const MaterialApp(home: CounterPage(title: 'Counter App Home Page')),
     );
 
-    // Ждем появления элемента с ключом 'delayedElement'
     final delayedText = find.byKey(const Key('delayedText'));
 
     await tester.pumpAndSettle(const Duration(seconds: 2));
