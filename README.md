@@ -9,7 +9,7 @@ Each automated test corresponds to a manual test case from the assignment.
 
 ## Requirements
 - Before running the tests, make sure you have installed:
-- Flutter SDK (3.22+ recommended)
+- Flutter SDK (3.38.5+ recommended)
 - Dart SDK (comes with Flutter)
 - Android Studio (for emulator)
 - Android SDK & Emulator
